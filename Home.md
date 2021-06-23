@@ -1,4 +1,4 @@
-Welcome to the solon wiki!
+## Solon 资料导航
 
 ### Solon 框架详解：
 
@@ -13,4 +13,20 @@ Welcome to the solon wiki!
 * [Solon 框架详解（九）- 渲染控制之定制统一的接口输出](https://my.oschina.net/noear/blog/4836128)
 * [Solon 框架详解（十）- Solon 的常用配置](https://my.oschina.net/noear/blog/4836129)
 * [Solon 框架详解（十一）- Solon Cloud 的配置说明](https://my.oschina.net/noear/blog/4984839)
+
+
+### Solon Aop 特色开发：
+
+* [《Solon Aop 特色开发（1）注入或手动获取配置》](https://my.oschina.net/noear/blog/5061001)
+* [《Solon Aop 特色开发（2）注入或手动获取Bean》](https://my.oschina.net/noear/blog/5061010)
+* [《Solon Aop 特色开发（3）构建一个Bean的三种方式》](https://my.oschina.net/noear/blog/5061018)
+* [《Solon Aop 特色开发（4）Bean 扫描的三种方式》](https://my.oschina.net/noear/blog/5061037)
+* [《Solon Aop 特色开发（5）切面与环绕拦截》](https://my.oschina.net/noear/blog/5061038)
+* [《Solon Aop 特色开发（6）新鲜货提取器，提取Bean的函数进行定制开发》](https://my.oschina.net/noear/blog/5061047)
+
+
+
+
+
+
 
